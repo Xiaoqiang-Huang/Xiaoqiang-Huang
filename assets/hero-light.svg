@@ -1,32 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 236" width="920" height="236" role="img" aria-label="Venus — Protocol Security &amp; Open-Source Contributor">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 246" width="800" height="246" role="img" aria-label="Venus — Protocol Security &amp; Open-Source Contributor">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="52%" stop-color="#eef4ff"/>
-      <stop offset="100%" stop-color="#e8eefc"/>
+      <stop offset="0%" stop-color="#f6f9ff"/>
+      <stop offset="52%" stop-color="#eaf1ff"/>
+      <stop offset="100%" stop-color="#f4f6fd"/>
     </linearGradient>
     <radialGradient id="orbA" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.14"/>
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.21"/>
       <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="orbB" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.13"/>
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="orbC" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.12"/>
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="accentStroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6366f1"/>
-      <stop offset="50%" stop-color="#0ea5e9"/>
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="50%" stop-color="#0284c7"/>
       <stop offset="100%" stop-color="#d97706"/>
     </linearGradient>
-    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.15" fill="#94a3b8" fill-opacity="0.24"/>
+    <linearGradient id="borderFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#dbe4f0" stop-opacity="1"/>
+      <stop offset="76%" stop-color="#dbe4f0" stop-opacity="0.7"/>
+      <stop offset="94%" stop-color="#dbe4f0" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#64748b" fill-opacity="0.22"/>
     </pattern>
     <clipPath id="heroClip">
-      <rect x="0.5" y="0.5" width="919" height="235" rx="18"/>
+      <rect x="0.5" y="0.5" width="799" height="245" rx="18"/>
     </clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
@@ -54,91 +59,85 @@
       .orb-float { animation: floatSlow 12s ease-in-out infinite; }
       .orb-rev { animation: floatRev 15s ease-in-out infinite; }
       .live-dot { animation: pulseLive 2.4s ease-in-out infinite; }
-      .orbit-cw { transform-origin: 738px 104px; animation: orbitSpin 28s linear infinite; }
-      .orbit-ccw { transform-origin: 738px 104px; animation: orbitSpinRev 20s linear infinite; }
+      .orbit-cw { transform-origin: 644px 102px; animation: orbitSpin 28s linear infinite; }
+      .orbit-ccw { transform-origin: 644px 102px; animation: orbitSpinRev 20s linear infinite; }
     </style>
   </defs>
 
   <g clip-path="url(#heroClip)">
     <!-- Base Atmospheric Canvas -->
-    <rect x="0" y="0" width="920" height="236" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="800" height="246" fill="url(#bgGrad)"/>
 
     <!-- Drifting Aurora Mesh Orbs -->
-    <ellipse cx="170" cy="40" rx="250" ry="150" fill="url(#orbA)" class="orb-float"/>
-    <ellipse cx="760" cy="70" rx="240" ry="165" fill="url(#orbC)" class="orb-rev"/>
-    <ellipse cx="560" cy="170" rx="210" ry="130" fill="url(#orbB)" class="orb-float"/>
+    <ellipse cx="145" cy="40" rx="230" ry="145" fill="url(#orbA)" class="orb-float"/>
+    <ellipse cx="660" cy="70" rx="220" ry="160" fill="url(#orbC)" class="orb-rev"/>
+    <ellipse cx="470" cy="170" rx="200" ry="125" fill="url(#orbB)" class="orb-float"/>
 
-    <!-- Subtle Editorial Dot Grid on Right Half -->
-    <rect x="460" y="0" width="460" height="210" fill="url(#dotGrid)"/>
+    <!-- Editorial Micro-Dot Grid on Right Half -->
+    <rect x="420" y="0" width="380" height="210" fill="url(#dotGrid)"/>
 
-    <!-- Left Editorial Content -->
-    <g transform="translate(46, 36)">
+    <!-- Left Editorial Content (cleanly elevated above bottom wave) -->
+    <g transform="translate(38, 20)">
       <!-- Eyebrow Pill -->
-      <rect x="0" y="0" width="248" height="26" rx="13" fill="rgba(255,255,255,0.82)" stroke="#cbd5e1" stroke-width="1"/>
-      <circle cx="15" cy="13" r="4" fill="#10b981" class="live-dot"/>
-      <text x="27" y="17" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.0" fill="#334155">PROTOCOL SECURITY · SYSTEMS</text>
+      <rect x="0" y="0" width="262" height="26" rx="13" fill="rgba(255,255,255,0.88)" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="15" cy="13" r="4.2" fill="#10b981" class="live-dot"/>
+      <text x="27" y="17.5" class="mono" font-size="12" font-weight="600" letter-spacing="0.9" fill="#334155">PROTOCOL SECURITY · SYSTEMS</text>
 
       <!-- Display Title + Venus Star Accent -->
-      <text x="0" y="78" class="sans" font-size="44" font-weight="800" letter-spacing="-1.0" fill="#0f172a">Venus</text>
-      <path d="M150 47 L153.2 55.8 L162 59 L153.2 62.2 L150 71 L146.8 62.2 L138 59 L146.8 55.8 Z" fill="#d97706"/>
+      <text x="0" y="76" class="sans" font-size="46" font-weight="800" letter-spacing="-1.0" fill="#0f172a">Venus</text>
+      <path d="M156 44 L159.5 53.5 L169 57 L159.5 60.5 L156 70 L152.5 60.5 L143 57 L152.5 53.5 Z" fill="#d97706"/>
 
       <!-- Subtitle -->
-      <text x="0" y="108" class="sans" font-size="15.5" font-weight="400" fill="#475569">Breaking protocol parsers, fixing upstream bugs,</text>
-      <text x="0" y="130" class="sans" font-size="15.5" font-weight="400" fill="#475569">and building local-first AI systems.</text>
+      <text x="0" y="106" class="sans" font-size="16" font-weight="400" fill="#334155">Breaking protocol parsers, fixing upstream bugs,</text>
+      <text x="0" y="128" class="sans" font-size="16" font-weight="400" fill="#334155">and building local-first AI systems.</text>
 
-      <!-- Glass Meta Chips -->
-      <g transform="translate(0, 148)">
-        <rect x="0" y="0" width="154" height="28" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
-        <text x="77" y="18" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#047857">✓ 3 Upstream Fixes</text>
+      <!-- Glass Meta Chips (bottom at y=174, well above wave at y=206+) -->
+      <g transform="translate(0, 146)">
+        <rect x="0" y="0" width="160" height="28" rx="14" fill="#ecfdf5" stroke="#86efac" stroke-width="1"/>
+        <text x="80" y="18.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#047857">✓ 3 Upstream Fixes</text>
 
-        <rect x="164" y="0" width="144" height="28" rx="14" fill="rgba(255,255,255,0.78)" stroke="#cbd5e1" stroke-width="1"/>
-        <text x="236" y="18" text-anchor="middle" class="mono" font-size="12" font-weight="500" fill="#334155">Stateful Fuzzing</text>
+        <rect x="169" y="0" width="146" height="28" rx="14" fill="rgba(255,255,255,0.86)" stroke="#cbd5e1" stroke-width="1"/>
+        <text x="242" y="18.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="500" fill="#1e293b">Stateful Fuzzing</text>
 
-        <rect x="318" y="0" width="160" height="28" rx="14" fill="rgba(255,255,255,0.78)" stroke="#cbd5e1" stroke-width="1"/>
-        <text x="398" y="18" text-anchor="middle" class="mono" font-size="12" font-weight="500" fill="#334155">C · Rust · Py · TS</text>
+        <rect x="324" y="0" width="150" height="28" rx="14" fill="rgba(255,255,255,0.86)" stroke="#cbd5e1" stroke-width="1"/>
+        <text x="399" y="18.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="500" fill="#1e293b">C · Rust · Py · TS</text>
       </g>
     </g>
 
     <!-- Right Kinetic Venus Orbital Protocol Emblem -->
     <g>
-      <!-- Outer static faint ring -->
-      <circle cx="738" cy="104" r="78" fill="none" stroke="#6366f1" stroke-opacity="0.26" stroke-width="1" stroke-dasharray="3 6"/>
-      <!-- Tilted orbital ellipse -->
-      <ellipse cx="738" cy="104" rx="92" ry="38" transform="rotate(-22 738 104)" fill="none" stroke="url(#accentStroke)" stroke-opacity="0.52" stroke-width="1.4"/>
-      <ellipse cx="738" cy="104" rx="64" ry="26" transform="rotate(28 738 104)" fill="none" stroke="#0ea5e9" stroke-opacity="0.34" stroke-width="1.1"/>
+      <circle cx="644" cy="102" r="74" fill="none" stroke="#4f46e5" stroke-opacity="0.30" stroke-width="1.1" stroke-dasharray="3 6"/>
+      <ellipse cx="644" cy="102" rx="88" ry="36" transform="rotate(-22 644 102)" fill="none" stroke="url(#accentStroke)" stroke-opacity="0.56" stroke-width="1.6"/>
+      <ellipse cx="644" cy="102" rx="60" ry="25" transform="rotate(28 644 102)" fill="none" stroke="#0284c7" stroke-opacity="0.38" stroke-width="1.2"/>
 
-      <!-- Orbiting Nodes (CW) -->
       <g class="orbit-cw">
-        <circle cx="738" cy="26" r="5" fill="#2563eb"/>
-        <circle cx="738" cy="26" r="10" fill="#2563eb" fill-opacity="0.18"/>
-        <circle cx="804" cy="146" r="4" fill="#10b981"/>
+        <circle cx="644" cy="28" r="5" fill="#2563eb"/>
+        <circle cx="644" cy="28" r="10" fill="#2563eb" fill-opacity="0.20"/>
+        <circle cx="707" cy="142" r="4.2" fill="#10b981"/>
       </g>
 
-      <!-- Orbiting Node (CCW) -->
       <g class="orbit-ccw">
-        <circle cx="684" cy="104" r="4.5" fill="#d97706"/>
-        <circle cx="684" cy="104" r="9" fill="#d97706" fill-opacity="0.20"/>
+        <circle cx="592" cy="102" r="4.5" fill="#d97706"/>
+        <circle cx="592" cy="102" r="9.5" fill="#d97706" fill-opacity="0.22"/>
       </g>
 
-      <!-- Central Faceted Protocol Shield Badge -->
-      <path d="M738 68 L768 79.5 V105 C768 125 755 138 738 145 C721 138 708 125 708 105 V79.5 Z" fill="#ffffff" fill-opacity="0.86" stroke="url(#accentStroke)" stroke-width="2"/>
-      <!-- State-graph inside shield -->
-      <line x1="726" y1="98" x2="750" y2="98" stroke="#1e293b" stroke-opacity="0.55" stroke-width="1.6"/>
-      <line x1="726" y1="98" x2="738" y2="120" stroke="#1e293b" stroke-opacity="0.55" stroke-width="1.6"/>
-      <line x1="750" y1="98" x2="738" y2="120" stroke="#1e293b" stroke-opacity="0.55" stroke-width="1.6"/>
-      <circle cx="726" cy="98" r="3.6" fill="#2563eb"/>
-      <circle cx="750" cy="98" r="3.6" fill="#10b981"/>
-      <circle cx="738" cy="120" r="3.6" fill="#d97706"/>
+      <!-- Central Protocol Shield -->
+      <path d="M644 66 L674 77.5 V103 C674 123 661 136 644 143 C627 136 614 123 614 103 V77.5 Z" fill="#ffffff" fill-opacity="0.92" stroke="url(#accentStroke)" stroke-width="2.1"/>
+      <line x1="632" y1="96" x2="656" y2="96" stroke="#1e293b" stroke-opacity="0.60" stroke-width="1.7"/>
+      <line x1="632" y1="96" x2="644" y2="118" stroke="#1e293b" stroke-opacity="0.60" stroke-width="1.7"/>
+      <line x1="656" y1="96" x2="644" y2="118" stroke="#1e293b" stroke-opacity="0.60" stroke-width="1.7"/>
+      <circle cx="632" cy="96" r="3.8" fill="#2563eb"/>
+      <circle cx="656" cy="96" r="3.8" fill="#10b981"/>
+      <circle cx="644" cy="118" r="3.8" fill="#d97706"/>
 
-      <!-- Editorial Coordinate Micro-caption -->
-      <text x="738" y="196" text-anchor="middle" class="mono" font-size="11.5" letter-spacing="2.2" fill="#64748b">FUZZ · DISCLOSE · FIX</text>
+      <text x="644" y="191" text-anchor="middle" class="mono" font-size="12" letter-spacing="2.0" fill="#475569">FUZZ · DISCLOSE · FIX</text>
     </g>
 
-    <!-- Layered Translucent Bottom Waves Melting Into Page Background -->
-    <path d="M0 198 C160 226, 330 176, 520 202 C690 225, 810 186, 920 196 L920 236 L0 236 Z" fill="#e2e8f0" fill-opacity="0.55"/>
-    <path d="M0 212 C190 234, 370 192, 575 214 C720 230, 835 202, 920 210 L920 236 L0 236 Z" fill="#ffffff"/>
+    <!-- Layered Translucent Bottom Waves Melting Seamlessly into Page Canvas -->
+    <path d="M0 216 C145 236, 300 202, 468 218 C615 234, 710 208, 800 214 L800 246 L0 246 Z" fill="#cbd5e1" fill-opacity="0.48"/>
+    <path d="M0 226 C170 243, 335 212, 515 227 C645 239, 735 219, 800 224 L800 246 L0 246 Z" fill="#ffffff"/>
   </g>
 
-  <!-- Crisp Outer Hairline Border (top & sides fade naturally with wave) -->
-  <rect x="0.5" y="0.5" width="919" height="235" rx="18" fill="none" stroke="#dbe4f0" stroke-width="1"/>
+  <!-- Soft Top/Side Border that Fades Out Before Wave -->
+  <rect x="0.5" y="0.5" width="799" height="245" rx="18" fill="none" stroke="url(#borderFade)" stroke-width="1"/>
 </svg>

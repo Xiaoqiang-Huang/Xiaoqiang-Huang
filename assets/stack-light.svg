@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 92" width="780" height="92" role="img" aria-label="Tech Stack: C, Python, Rust, TypeScript, JavaScript, SQLite, Linux, Docker">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g transform="translate(1, 1)">
+    <rect x="0" y="0" width="184" height="40" rx="11" fill="#f8fafc" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="8" y="7" width="32" height="26" rx="7" fill="#283593"/>
+    <text x="24" y="24.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#ffffff">C</text>
+    <text x="52" y="25" class="sans" font-size="14" font-weight="600" fill="#1e293b">C</text>
+  </g>
+  <g transform="translate(199, 1)">
+    <rect x="0" y="0" width="184" height="40" rx="11" fill="#f8fafc" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="8" y="7" width="32" height="26" rx="7" fill="#306998"/>
+    <text x="24" y="24.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#ffd43b">Py</text>
+    <text x="52" y="25" class="sans" font-size="14" font-weight="600" fill="#1e293b">Python</text>
+  </g>
+  <g transform="translate(397, 1)">
+    <rect x="0" y="0" width="184" height="40" rx="11" fill="#f8fafc" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="8" y="7" width="32" height="26" rx="7" fill="#1f2328"/>
+    <text x="24" y="24.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#f74c00">Rs</text>
+    <text x="52" y="25" class="sans" font-size="14" font-weight="600" fill="#1e293b">Rust</text>
+  </g>
+  <g transform="translate(595, 1)">
+    <rect x="0" y="0" width="184" height="40" rx="11" fill="#f8fafc" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="8" y="7" width="32" height="26" rx="7" fill="#3178c6"/>
+    <text x="24" y="24.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#ffffff">TS</text>
+    <text x="52" y="25" class="sans" font-size="14" font-weight="600" fill="#1e293b">TypeScript</text>
+  </g>
+  <g transform="translate(1, 51)">
+    <rect x="0" y="0" width="184" height="40" rx="11" fill="#f8fafc" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="8" y="7" width="32" height="26" rx="7" fill="#f7df1e"/>
+    <text x="24" y="24.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#111827">JS</text>
+    <text x="52" y="25" class="sans" font-size="14" font-weight="600" fill="#1e293b">JavaScript</text>
+  </g>
+  <g transform="translate(199, 51)">
+    <rect x="0" y="0" width="184" height="40" rx="11" fill="#f8fafc" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="8" y="7" width="32" height="26" rx="7" fill="#0f80cc"/>
+    <text x="24" y="24.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#ffffff">SQL</text>
+    <text x="52" y="25" class="sans" font-size="14" font-weight="600" fill="#1e293b">SQLite</text>
+  </g>
+  <g transform="translate(397, 51)">
+    <rect x="0" y="0" width="184" height="40" rx="11" fill="#f8fafc" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="8" y="7" width="32" height="26" rx="7" fill="#334155"/>
+    <text x="24" y="24.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#34d399">sh</text>
+    <text x="52" y="25" class="sans" font-size="14" font-weight="600" fill="#1e293b">Linux</text>
+  </g>
+  <g transform="translate(595, 51)">
+    <rect x="0" y="0" width="184" height="40" rx="11" fill="#f8fafc" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="8" y="7" width="32" height="26" rx="7" fill="#0db7ed"/>
+    <text x="24" y="24.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#ffffff">Dk</text>
+    <text x="52" y="25" class="sans" font-size="14" font-weight="600" fill="#1e293b">Docker</text>
+  </g>
+</svg>

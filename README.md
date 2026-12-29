@@ -1,4 +1,4 @@
-<!-- Hero Banner: Self-hosted Light / Dark Editorial Wave + Orbital Emblem -->
+<!-- Hero Banner: Self-hosted Light / Dark Editorial Wave + Kinetic Venus Orbital Emblem -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
@@ -54,10 +54,10 @@
 
 <p align="center">
   <sub>
-    <b>Upstream Fix Trail:</b>&nbsp;
-    <a href="https://github.com/hfiref0x/LightFTP/pull/82">LightFTP PR #82</a> (<code>#80</code>) &nbsp;·&nbsp;
-    <a href="https://github.com/hfiref0x/LightFTP/pull/83">LightFTP PR #83</a> (<code>#81</code>) &nbsp;·&nbsp;
-    <a href="https://github.com/hfiref0x/LightFTP/commit/ce9ac1823530161f66bbebf42c9d627a3f91d3c4"><code>ce9ac18</code></a> &amp;
+    <b>Fixes:</b>&nbsp;
+    <a href="https://github.com/hfiref0x/LightFTP/pull/82">PR #82</a> (<code>#80</code>) &nbsp;·&nbsp;
+    <a href="https://github.com/hfiref0x/LightFTP/pull/83">PR #83</a> (<code>#81</code>) &nbsp;·&nbsp;
+    <a href="https://github.com/hfiref0x/LightFTP/commit/ce9ac1823530161f66bbebf42c9d627a3f91d3c4"><code>ce9ac18</code></a> /
     <a href="https://github.com/hfiref0x/LightFTP/commit/fa0c7c2"><code>fa0c7c2</code></a> (<code>#93</code>)
   </sub>
 </p>
@@ -76,9 +76,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,py,rust,ts,js,sqlite,linux,docker&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,py,rust,ts,js,sqlite,linux,docker&theme=light" />
-    <img src="https://skillicons.dev/icons?i=c,py,rust,ts,js,sqlite,linux,docker&theme=light" alt="C, Python, Rust, TypeScript, JavaScript, SQLite, Linux, Docker" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img src="./assets/stack-light.svg" alt="Tech Stack: C, Python, Rust, TypeScript, JavaScript, SQLite, Linux, Docker" width="100%" />
   </picture>
 </p>
 
