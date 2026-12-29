@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 124" width="920" height="124" role="img" aria-label="Research and Engineering Focus">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#11161d"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Left Pillar Card -->
+  <g>
+    <rect x="0.5" y="0.5" width="450" height="123" rx="14" fill="url(#fbg)" stroke="#30363d" stroke-width="1"/>
+    <text x="24" y="30" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#58a6ff">01 / RESEARCH</text>
+    <text x="24" y="56" class="sans" font-size="16.5" font-weight="700" fill="#f0f6fc">Protocol Security &amp; Stateful Fuzzing</text>
+    <text x="24" y="78" class="sans" font-size="12.5" fill="#8b949e">State-aware fuzzing, RFC auditing &amp; upstream bug triage.</text>
+    <g transform="translate(24, 90)">
+      <rect x="0" y="0" width="96" height="22" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="48" y="15" text-anchor="middle" class="mono" font-size="11.5" fill="#c9d1d9">AFL / Fuzzing</text>
+      <rect x="104" y="0" width="110" height="22" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="159" y="15" text-anchor="middle" class="mono" font-size="11.5" fill="#c9d1d9">RFC Analysis</text>
+      <rect x="222" y="0" width="94" height="22" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="269" y="15" text-anchor="middle" class="mono" font-size="11.5" fill="#c9d1d9">C · Python</text>
+    </g>
+  </g>
+
+  <!-- Right Pillar Card -->
+  <g transform="translate(469, 0)">
+    <rect x="0.5" y="0.5" width="450" height="123" rx="14" fill="url(#fbg)" stroke="#30363d" stroke-width="1"/>
+    <text x="24" y="30" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#fbbf24">02 / ENGINEERING</text>
+    <text x="24" y="56" class="sans" font-size="16.5" font-weight="700" fill="#f0f6fc">Local-First AI &amp; Memory Tooling</text>
+    <text x="24" y="78" class="sans" font-size="12.5" fill="#8b949e">Privacy-first tools, SQLite memory &amp; knowledge graphs.</text>
+    <g transform="translate(24, 90)">
+      <rect x="0" y="0" width="102" height="22" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="51" y="15" text-anchor="middle" class="mono" font-size="11.5" fill="#c9d1d9">Agent Memory</text>
+      <rect x="110" y="0" width="108" height="22" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="164" y="15" text-anchor="middle" class="mono" font-size="11.5" fill="#c9d1d9">Rust · TS</text>
+      <rect x="226" y="0" width="84" height="22" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="268" y="15" text-anchor="middle" class="mono" font-size="11.5" fill="#c9d1d9">SQLite</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 96" width="920" height="96" role="img" aria-label="hfiref0x/LightFTP #81: STOR Returns 226 Transfer Complete on Write Failure">
+  <defs>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="95" rx="14" fill="url(#cbg)" stroke="#d8dee4" stroke-width="1"/>
+  <!-- Left Colored Accent Pill Bar -->
+  <rect x="8" y="16" width="4" height="64" rx="2" fill="#e11d48"/>
+
+  
+        <rect x="24" y="29" width="38" height="38" rx="10" fill="#fff1f2" stroke="#fecdd3" stroke-width="1"/>
+        <path d="M43 37 L53 41 V48.5 C53 54 48.8 58 43 60 C37.2 58 33 54 33 48.5 V41 Z" fill="none" stroke="#be123c" stroke-width="1.8" stroke-linejoin="round"/>
+        <line x1="43" y1="44.5" x2="43" y2="50" stroke="#be123c" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="43" cy="53.5" r="1.15" fill="#be123c"/>
+        
+
+  <!-- Middle Content -->
+  <g transform="translate(78, 0)">
+    <!-- Meta row -->
+    <text x="0" y="29" class="mono" font-size="12.5" font-weight="600" fill="#0969da">hfiref0x/LightFTP <tspan fill="#656d76" font-weight="500">#81</tspan></text>
+    <rect x="178" y="15" width="82" height="20" rx="10" fill="#fff1f2" stroke="#fecdd3" stroke-width="1"/>
+    <text x="219.0" y="29" text-anchor="middle" class="mono" font-size="11" font-weight="700" letter-spacing="0.5" fill="#be123c">SECURITY</text>
+
+    <!-- Title -->
+    <text x="0" y="54" class="sans" font-size="15.5" font-weight="700" fill="#0f172a">STOR Returns 226 Transfer Complete on Write Failure</text>
+    <!-- Description -->
+    <text x="0" y="76" class="sans" font-size="12.5" font-weight="400" fill="#57606a">False 226 reply when file write fails, causing silent data loss</text>
+  </g>
+
+  <!-- Right Verified Status Pill -->
+  <g transform="translate(706, 22)">
+    <rect x="0" y="0" width="166" height="28" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
+    <text x="83" y="18.5" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#047857">✓ PR #83 · Resolved</text>
+    <text x="83" y="48" text-anchor="middle" class="mono" font-size="11.5" fill="#57606a">master · Verified 550</text>
+  </g>
+
+  <!-- Subtle External Arrow -->
+  <text x="894" y="53" text-anchor="middle" class="sans" font-size="16" fill="#94a3b8">↗</text>
+</svg>
