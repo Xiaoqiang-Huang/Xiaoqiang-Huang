@@ -10,9 +10,9 @@
 <!-- Dynamic Typing Subtitle (Light / Dark Adaptive) -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1400&color=7DD3FC&center=true&vCenter=true&width=680&height=34&lines=Stateful+Protocol+Fuzzing+%26+Vulnerability+Discovery;Open-Source+Security+Contributor+%C2%B7+3+Upstream+Fixes;Building+Local-First+AI+%26+Agent+Memory+Tooling" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1400&color=1D4ED8&center=true&vCenter=true&width=680&height=34&lines=Stateful+Protocol+Fuzzing+%26+Vulnerability+Discovery;Open-Source+Security+Contributor+%C2%B7+3+Upstream+Fixes;Building+Local-First+AI+%26+Agent+Memory+Tooling" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1400&color=1D4ED8&center=true&vCenter=true&width=680&height=34&lines=Stateful+Protocol+Fuzzing+%26+Vulnerability+Discovery;Open-Source+Security+Contributor+%C2%B7+3+Upstream+Fixes;Building+Local-First+AI+%26+Agent+Memory+Tooling" alt="Typing Subtitle" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1400&color=7DD3FC&center=true&vCenter=true&width=680&height=34&lines=Stateful+Protocol+Fuzzing+%26+Vulnerability+Discovery;5+Upstream+Fixes+across+LIVE555+%26+LightFTP;Building+Local-First+AI+%26+Agent+Memory+Tooling" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1400&color=1D4ED8&center=true&vCenter=true&width=680&height=34&lines=Stateful+Protocol+Fuzzing+%26+Vulnerability+Discovery;5+Upstream+Fixes+across+LIVE555+%26+LightFTP;Building+Local-First+AI+%26+Agent+Memory+Tooling" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1400&color=1D4ED8&center=true&vCenter=true&width=680&height=34&lines=Stateful+Protocol+Fuzzing+%26+Vulnerability+Discovery;5+Upstream+Fixes+across+LIVE555+%26+LightFTP;Building+Local-First+AI+%26+Agent+Memory+Tooling" alt="Typing Subtitle" />
   </picture>
 </p>
 
@@ -20,7 +20,27 @@
 
 ### Open-Source Contributions &amp; Disclosures
 
-<sub>Verified security &amp; RFC compliance vulnerabilities independently reported with PoC and fixed upstream. Click any card to inspect the issue.</sub>
+<sub>Verified security &amp; RFC compliance vulnerabilities independently reported with PoC / patches and fixed upstream. Click any card for upstream proof.</sub>
+
+<p align="center">
+  <a href="https://download.live555.com/changelog.txt">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-live555-dos-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-live555-dos-light.svg" />
+      <img src="./assets/contrib-live555-dos-light.svg" alt="LIVE555 2027.01.01 — Pipelined DESCRIBE Over RTP/TCP Stack Overflow (CWE-674, Patch Merged)" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://download.live555.com/changelog.txt">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-live555-state-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-live555-state-light.svg" />
+      <img src="./assets/contrib-live555-state-light.svg" alt="LIVE555 2027.01.01 — Stale RTSP Track Returns 200 OK After TEARDOWN (RFC 2326, Patch Merged)" width="100%" />
+    </picture>
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/hfiref0x/LightFTP/issues/80">
@@ -54,7 +74,10 @@
 
 <p align="center">
   <sub>
-    <b>Fixes:</b>&nbsp;
+    <b>LIVE555:</b>&nbsp;
+    <a href="https://download.live555.com/changelog.txt">Changelog (<code>2027.01.01</code>)</a>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <b>LightFTP:</b>&nbsp;
     <a href="https://github.com/hfiref0x/LightFTP/pull/82">PR #82</a> (<code>#80</code>) &nbsp;·&nbsp;
     <a href="https://github.com/hfiref0x/LightFTP/pull/83">PR #83</a> (<code>#81</code>) &nbsp;·&nbsp;
     <a href="https://github.com/hfiref0x/LightFTP/commit/ce9ac1823530161f66bbebf42c9d627a3f91d3c4"><code>ce9ac18</code></a> /
